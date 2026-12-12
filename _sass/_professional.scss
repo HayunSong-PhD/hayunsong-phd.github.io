@@ -465,11 +465,15 @@ summary:focus-visible {
   color: $dark-gray;
   font-size: clamp(14px, 0.86rem, 16px);
   line-height: 1.6;
+
+  [lang="ko"] {
+    word-break: keep-all;
+  }
 }
 
 .presentation__program {
   display: inline-block;
-  margin: 0.45rem 0 0.35rem;
+  margin: 0.45rem 1.25rem 0.35rem 0;
   font-size: clamp(14px, 0.86rem, 16px);
   font-weight: 600;
   text-decoration: none;

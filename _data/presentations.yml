@@ -1,3 +1,44 @@
+# Optional keys: role, theme, session, venue, program_url, program_label,
+# video_url, original_title, program_title. Leave a key out when it does not
+# apply; do not set it to an empty string.
+- id: bok-kcci-2026
+  title: "Session 3 Panel Discussion"
+  date: "2026-12-11"
+  role: "Discussant"
+  event: "5th Bank of Korea–Korea Chamber of Commerce and Industry Joint Seminar"
+  theme: "AI Economy, Challenges for Sustainable Growth"
+  location: "Seoul, Korea"
+  venue: "Conference Hall, Bank of Korea Annex Building"
+  program_url: "https://www.bok.or.kr/portal/pgm/master/view.do?progrmSn=303&progrmSeCd=01&menuNo=200419&pageIndex=1"
+  program_label: "Bank of Korea event notice (Korean)"
+
+- id: kiep-imf-2026
+  title: "AI Diffusion and Factor Markets: Evidence on Investment, Employment, and Wages"
+  date: "2026-12-01"
+  event: "16th KIEP-IMF Joint Conference"
+  location: "Seoul, Korea"
+  venue: "Hotel President"
+  session: "Session II: AI Diffusion and Labor Markets"
+  program_url: "https://www.kiep.go.kr/board.es?mid=a10503000000&bid=0025&act=view&list_no=26830&tag=&nPage=1"
+  program_label: "KIEP press release (Korean)"
+
+- id: khu-2026
+  title: "Threshold Testing and Estimation in Global VAR Models"
+  date: "2026-10-29"
+  role: "Invited speaker"
+  event: "Department of Economics Seminar, Kyung Hee University"
+  location: "Seoul, Korea"
+  venue: "College of Politics and Economics"
+
+- id: kcif-2026
+  title: "Cross-Country Differences in Claude Use and Korea's Distinctive Features"
+  original_title: "Claude 활용의 국가 간 차이와 한국의 특징"
+  date: "2026-10-22"
+  role: "Invited speaker"
+  event: "Korea Center for International Finance (KCIF)"
+  location: "Seoul, Korea"
+  venue: "KFB Building"
+
 - id: kiea-2026
   title: "Country-Specific Threshold Estimation in Global VARs"
   date: "2026-08-18"
@@ -7,3 +48,14 @@
   session: "Session 1B (International Finance): Applied Econometrics"
   program_url: "https://2026-kiea-summerconference.netlify.app/#program"
   program_title: "Estimation and Inference for Threshold-Augmented Global VARs"
+
+- id: kei-2026
+  title: "The Iran War and Korea's Energy Impact"
+  date: "2026-05-20"
+  role: "Panelist"
+  event: "Korea Economic Institute of America (KEI)"
+  location: "Washington, DC, USA"
+  venue: "KEI Event Space, 1800 K Street NW"
+  program_url: "https://keia.org/event/the-iran-war-and-koreas-energy-impact/"
+  program_label: "Event page"
+  video_url: "https://www.youtube.com/watch?v=G4sTBwtwI18"
