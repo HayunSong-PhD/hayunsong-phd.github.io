@@ -31,8 +31,18 @@ redirect_from:
   {% for presentation in recent_presentations limit: 1 %}
   <p>
     <time datetime="{{ presentation.date }}">{{ presentation.date | date: "%B %Y" }}</time>
+    {% if presentation.role == "Discussant" %}
+    <span>Served as a discussant in the {{ presentation.title }} at the {{ presentation.event }}.</span>
+    {% elsif presentation.role == "Panelist" %}
+    <span>Spoke as a panelist on <em>{{ presentation.title }}</em> at the {{ presentation.event }}.</span>
+    {% else %}
     <span>Presented <em>{{ presentation.title }}</em> at the {{ presentation.event }}.</span>
+    {% endif %}
+    {% if presentation.role == "Discussant" or presentation.role == "Panelist" %}
+    <a href="/publications/#{{ presentation.id }}">Event details <span aria-hidden="true">&rarr;</span></a>
+    {% else %}
     <a href="/publications/#{{ presentation.id }}">Presentation details <span aria-hidden="true">&rarr;</span></a>
+    {% endif %}
   </p>
   {% endfor %}
 </section>
