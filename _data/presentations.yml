@@ -59,3 +59,22 @@
   program_url: "https://keia.org/event/the-iran-war-and-koreas-energy-impact/"
   program_label: "Event page"
   video_url: "https://www.youtube.com/watch?v=G4sTBwtwI18"
+
+- id: kiea-winter-2025
+  title: "Volatility Spillovers in Foreign Exchange Markets among China, Japan and South Korea"
+  date: "2025-12-22"
+  role: "Discussant"
+  event: "2025 KIEA Winter Conference"
+  location: "Seoul, Korea"
+  venue: "Daewoo Hall, Yonsei University"
+  session: "Session 2A: Macroeconometrics"
+  program_url: "https://www.kiea.or.kr/board/board_view.php?bbs_id=notice&kbbs_doc_num=172"
+  program_label: "KIEA program notice (Korean)"
+
+- id: trilateral-2025
+  title: "Session 2: The Impact of Artificial Intelligence on Economic Development: Opportunities and Challenges"
+  date: "2025-11-20"
+  role: "Discussant"
+  event: "18th Trilateral Workshop of CASS-KIEP-PRI"
+  theme: "Economic Cooperation under the Background of Reshaping the International Economic and Trade Pattern"
+  location: "Beijing, China"
