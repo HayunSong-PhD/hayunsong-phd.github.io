@@ -49,7 +49,7 @@
 \newcommand{\cvsection}[1]{%
   \iflongcv
     \Needspace{4\baselineskip}%
-    \vspace{0.55em}%
+    \vspace{0.4em}%
     {\large\bfseries\MakeUppercase{#1}}\par
     \vspace{1.5pt}\hrule\vspace{4pt}%
   \else
@@ -64,7 +64,7 @@
   \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X >{\raggedleft\arraybackslash}p{1.35in}@{}}
     #1 & #3
   \end{tabularx}\par
-  \ifstrempty{#2}{}{{\small\hspace*{1.8em}#2\par}}%
+  \ifstrempty{#2}{}{\nopagebreak{\small\hspace*{1.8em}#2\par}}%
 }
 
 \newcommand{\paper}[2]{\item #1. \emph{#2}.}
@@ -78,7 +78,7 @@
 
 \begin{document}
 \iflongcv
-  \fontsize{9.5}{11}\selectfont
+  \fontsize{9.5}{10.7}\selectfont
 \fi
 
 \begin{center}
@@ -173,6 +173,8 @@ Econometrics, Applied Econometrics, Bayesian Statistics
 \datedentry{\textbf{Cross-Country Differences in Claude Use and Korea's Distinctive Features} (Invited)}{Korea Center for International Finance (KCIF), Seoul, Korea; delivered in Korean}{Oct. 22, 2026}
 \datedentry{\textbf{Country-Specific Threshold Estimation in Global VARs}}{\href{https://2026-kiea-summerconference.netlify.app/\#program}{2026 KIEA Summer Conference}, Session 1B (International Finance): Applied Econometrics, Gangneung, Korea}{Aug. 18, 2026}
 \datedentry{\textbf{The Iran War and Korea's Energy Impact} (Panelist)}{\href{https://keia.org/event/the-iran-war-and-koreas-energy-impact/}{Korea Economic Institute of America (KEI)}, Washington, DC, USA}{May 20, 2026}
+\datedentry{\textbf{Volatility Spillovers in Foreign Exchange Markets among China, Japan and South Korea}}{Discussant, \href{https://www.kiea.or.kr/board/board_view.php?bbs_id=notice\&kbbs_doc_num=172}{2025 KIEA Winter Conference}, Session 2A: Macroeconometrics, Seoul, Korea}{Dec. 22, 2025}
+\datedentry{\textbf{Session 2: The Impact of Artificial Intelligence on Economic Development}}{Discussant, 18th Trilateral Workshop of CASS-KIEP-PRI, Beijing, China}{Nov. 20, 2025}
 \fi
 
 \iflongcv
