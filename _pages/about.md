@@ -1,6 +1,7 @@
 ---
 permalink: /
-title: "About"
+title: "Hayun Song"
+seo_title: "Hayun Song | Economist, KIEP"
 excerpt: "I am an econometrician at KIEP, focusing on econometric theory and Bayesian methods with applications to international macroeconomics and finance."
 author_profile: true
 redirect_from: 
@@ -8,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 <div class="home-intro">
-  <p class="home-intro__eyebrow">Associate Research Fellow · KIEP</p>
+  <p class="home-intro__subtitle">Associate Research Fellow · Korea Institute for International Economic Policy</p>
   <p class="home-intro__lead">Econometrician.</p>
   <p>
     I work in the International Macroeconomics Team, Department of International Macroeconomics and Finance, at the <a href="https://www.kiep.go.kr/">Korea Institute for International Economic Policy (KIEP)</a>. My research focuses on econometric theory and Bayesian methods, with applications to international macroeconomics and finance.
@@ -60,10 +61,30 @@ redirect_from:
   </ul>
 </section>
 
+{% assign selected_research = site.publications | where: "category", "jmp" | sort: "date" | reverse %}
+{% assign working_papers = site.publications | where: "category", "working_paper" | where_exp: "post", "post.summary" | sort: "date" | reverse %}
+{% assign academic_papers = selected_research | concat: working_papers %}
+<section class="home-section" aria-labelledby="academic-research">
+  <div class="home-section__heading">
+    <h2 id="academic-research" class="home-section__title">Academic Research</h2>
+    <a href="/publications/#academic">All academic papers</a>
+  </div>
+
+  <div class="home-publications">
+    {% for post in academic_papers limit: 3 %}
+      <article class="home-publication">
+        <p class="home-publication__date">{{ post.date | date: "%Y" }}</p>
+        <h3>{% if post.download_link %}<a href="{{ post.download_link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
+        <p class="home-publication__venue">{% if post.category == "jmp" %}Selected research{% else %}Working paper{% endif %}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="home-section" aria-labelledby="recent-publications">
   <div class="home-section__heading">
-    <h2 id="recent-publications" class="home-section__title">Recent KIEP Publications</h2>
-    <a href="/publications/#kiep-publications">View all research</a>
+    <h2 id="recent-publications" class="home-section__title">Recent KIEP Reports</h2>
+    <a href="/publications/#kiep-publications">All KIEP reports</a>
   </div>
 
   {% assign recent_kiep = site.publications | where: "category", "kiep_publication" | sort: "date" | reverse %}
