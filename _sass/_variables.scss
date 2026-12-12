@@ -52,6 +52,7 @@ $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 $lighter-gray               : mix(#fff, $gray, 90%);
+$muted-text-color           : #646b70; // secondary text; 5.4:1 on white (WCAG AA)
 
 $body-color                 : #fff;
 $background-color           : #fff;

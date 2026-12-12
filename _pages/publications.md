@@ -5,28 +5,19 @@ permalink: /publications/
 author_profile: true
 ---
 
-<p class="research-intro">My research spans international macroeconomics, econometric theory, and data-driven methods for learning economic dependence. KIEP titles link to the institute's official publication pages.</p>
+<p class="research-intro">My research spans international macroeconomics, econometric theory, and data-driven methods for learning economic dependence.</p>
 
 {% if author.googlescholar %}
   <p>You can also find my articles on <a href="{{ author.googlescholar }}">Google Scholar</a>.</p>
 {% endif %}
 
-<nav class="research-jump" aria-label="Research sections">
-  <a href="#kiep-publications">KIEP Publications</a>
-  <a href="#selected-research">Selected Research</a>
-  <a href="#working-papers">Working Papers</a>
-  <a href="#presentations">Presentations &amp; Seminars</a>
+<nav class="research-tabs" aria-label="Research categories" data-research-tabs>
+  <a class="research-tabs__tab" href="#academic" data-tab-target="academic">Academic Papers</a>
+  <a class="research-tabs__tab" href="#kiep-publications" data-tab-target="kiep-publications">KIEP Reports</a>
+  <a class="research-tabs__tab" href="#presentations" data-tab-target="presentations">Presentations</a>
 </nav>
 
-<section class="research-section" aria-labelledby="kiep-publications">
-<h2 id="kiep-publications">KIEP Publications</h2>
-{% for post in site.publications reversed %}
-  {% if post.category == 'kiep_publication' %}
-    {% include archive-single.html compact_abstract=true %}
-  {% endif %}
-{% endfor %}
-</section>
-
+<div class="research-panel" id="academic">
 <section class="research-section" aria-labelledby="selected-research">
 <h2 id="selected-research">Selected Research</h2>
 {% for post in site.publications reversed %}
@@ -44,9 +35,20 @@ author_profile: true
   {% endif %}
 {% endfor %}
 </section>
+</div>
 
-<section class="research-section" aria-labelledby="presentations">
-<h2 id="presentations">Presentations &amp; Seminars</h2>
+<section class="research-section research-panel" id="kiep-publications" aria-labelledby="kiep-publications-title">
+<h2 id="kiep-publications-title" class="research-panel__title">KIEP Reports</h2>
+<p class="research-panel__note">Titles link to the institute's official publication pages.</p>
+{% for post in site.publications reversed %}
+  {% if post.category == 'kiep_publication' %}
+    {% include archive-single.html compact_abstract=true %}
+  {% endif %}
+{% endfor %}
+</section>
+
+<section class="research-section research-panel" id="presentations" aria-labelledby="presentations-title">
+<h2 id="presentations-title" class="research-panel__title">Presentations &amp; Seminars</h2>
 {% assign presentations = site.data.presentations | sort: "date" | reverse %}
 {% assign presentation_years = presentations | group_by_exp: "item", "item.date | date: '%Y'" %}
 {% for year in presentation_years %}
@@ -85,3 +87,5 @@ author_profile: true
 </div>
 {% endfor %}
 </section>
+
+<script src="/assets/js/research-tabs.js" defer></script>
